@@ -1,0 +1,11 @@
+project-almanac-security-scanner/
+│
+├── scanner/
+│   └── scanner.py
+│
+├── logs/
+│   └── .gitkeep
+│
+├── README.md
+├── requirements.txt
+└── .gitignore
